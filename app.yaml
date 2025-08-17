@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: mysite5
+owner: joe-x5
+package: .
